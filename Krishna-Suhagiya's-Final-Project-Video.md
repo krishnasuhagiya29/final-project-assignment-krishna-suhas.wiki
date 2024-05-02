@@ -17,6 +17,15 @@ The demo video demonstrates:
 * The server application implementation
 * How to run the project demo with the above implementation and the [client](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/wiki/Suhas-Srinivasa-Reddys's-Contribution-to-Speed-Limit-Assist) implementation
 
+**Note:** 
+* The following packages were enabled from the buildroot:
+    * BR2_PACKAGE_PYTHON3=y
+    * BR2_PACKAGE_PYTHON3_PY_PYC=y
+    * BR2_PACKAGE_PYTHON_PILLOW=y
+    * BR2_PACKAGE_PYTHON_PIP=y
+* The user might need to change the system time using `sudo date MMDDhhmm[[CC]YY][.ss]`command
+* Before running the speed-detect python script, it is required to install the pytesseract library using `sudo pip install pytesseract` command
+
 # Challenges
 * There were not enough references for enabling the gstreamer from buildroot configurations. So, it was required to go step by step as following:
     * Enable all basic gstreamer configurations: https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/06377bc79c204a1a02e8add810617abc6db69fe7
