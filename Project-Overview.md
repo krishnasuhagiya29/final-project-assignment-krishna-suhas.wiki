@@ -96,5 +96,5 @@ NA
 # Student Video Demos
 Krishna Suhagiya's Final Project Video 
 
-Suhas Srinivasa Reddy's Final Project Video
+[Suhas Srinivasa Reddy's Final Project Video](https://github.com/krishnasuhagiya29/final-project-assignment-krishna-suhas/wiki/Suhas-Srinivasa-Reddys's-Final-Project-Video)
 
